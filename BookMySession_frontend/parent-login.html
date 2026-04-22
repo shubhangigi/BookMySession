@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="initial-scale=1, width=device-width" />
+
+    <link rel="stylesheet" href="./global.css" />
+    <link rel="stylesheet" href="./index.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=font:wght@400&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Playfair Display:wght@700&display=swap"
+    />
+  </head>
+  <body>
+    <div class="parent-login">
+      <img class="frame-icon" alt="" src="./public/frame.svg" />
+
+      <img class="frame-icon1" alt="" src="./public/frame1.svg" />
+
+      <img class="frame-icon2" alt="" src="./public/frame2.svg" />
+
+      <img class="frame-icon3" alt="" src="./public/frame3.svg" />
+
+      <img class="frame-icon4" alt="" src="./public/frame4.svg" />
+
+      <img class="frame-icon5" alt="" src="./public/frame5.svg" />
+
+      <div class="parent-login-child"></div>
+      <div class="frame-parent">
+        <div class="frame-wrapper">
+          <div class="frame-group">
+            <div class="please-enter-valid-info-wrapper">
+              <b class="please-enter-valid-container">
+                <p class="please-enter">Please Enter</p>
+                <p class="please-enter">Valid Info</p>
+              </b>
+            </div>
+            <div class="frame-wrapper">
+              <div class="your-name-parent">
+                <div class="please-enter-valid-container">Your Name</div>
+                <div class="frame-child"></div>
+              </div>
+            </div>
+            <div class="frame-div">
+              <div class="child-name-wrapper">
+                <div class="please-enter-valid-container">Child Name</div>
+              </div>
+              <div class="frame-child"></div>
+            </div>
+            <div class="frame-wrapper">
+              <div class="your-name-parent">
+                <div class="please-enter-valid-container">
+                  Your Session Code
+                </div>
+                <div class="frame-child"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="login-wrapper" id="frameContainer9">
+          <div class="login" id="loginText">Login</div>
+        </div>
+      </div>
+      <div class="frame">
+        <div class="welcome-to-bookmysession-wrapper">
+          <b class="welcome-to-bookmysession-container">
+            <p class="please-enter">Welcome to</p>
+            <p class="please-enter">BookMySession</p>
+          </b>
+        </div>
+      </div>
+      <div class="frame1">
+        <img
+          class="copy-1-icon"
+          alt=""
+          src="./public/110092401-copy-1@2x.png"
+        />
+      </div>
+    </div>
+
+    <script>
+      var loginText = document.getElementById("loginText");
+      if (loginText) {
+        loginText.addEventListener("click", function (e) {
+          window.location.href = "./parent-1.html";
+        });
+      }
+      
+      var frameContainer9 = document.getElementById("frameContainer9");
+      if (frameContainer9) {
+        frameContainer9.addEventListener("click", function (e) {
+          window.location.href = "./parent-1.html";
+        });
+      }
+      </script>
+  </body>
+</html>

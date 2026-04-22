@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  line-height: normal;
+}
+
+:root {
+  /* fonts */
+  --font-poppins: Poppins;
+  --semibold-16: Inter;
+  --font-font: font;
+  --font-playfair-display: "Playfair Display";
+
+  /* font sizes */
+  --font-size-61xl: 80px;
+  --semibold-16-size: 16px;
+  --font-size-29xl: 48px;
+  --font-size-xs: 12px;
+  --font-size-xl: 20px;
+  --font-size-21xl: 40px;
+
+  /* Colors */
+  --color-mediumslateblue: #925fe2;
+  --color-whitesmoke: #eee;
+  --color-mediumpurple: #9c6fe4;
+  --text-colors-text-colors-white: #fff;
+  --color-gray-100: #1c1d21;
+  --color-gray-200: #000103;
+  --border-color-white-border: rgba(255, 255, 255, 0.2);
+  --surface-colors-surface-sidebar-topbar-surface: rgba(255, 255, 255, 0.1);
+  --surface-colors-surface-nav-tab-surface-on: rgba(0, 0, 0, 0.2);
+  --white-colors-white-5: rgba(255, 255, 255, 0.05);
+  --color-gray-300: rgba(255, 255, 255, 0.5);
+  --color-gray-400: rgba(255, 255, 255, 0.4);
+  --surface-colors-surface-logo-surface-02: #000;
+  --blue-color: #5081ff;
+  --color-linen: #faefe3;
+  --color-darkorange: #fe6e06;
+
+  /* Spacing */
+  --boundvariablesdata: 24px;
+  --boundvariablesdata1: 8px;
+  --boundvariablesdata2: 16px;
+  --boundvariablesdata3: 12px;
+  --boundvariablesdata4: 4px;
+
+  /* Gaps */
+  --gap-29xl: 48px;
+  --gap-xs: 12px;
+  --gap-21xl: 40px;
+  --gap-base: 16px;
+  --gap-5xs: 8px;
+  --gap-13xl: 32px;
+  --gap-5xl: 24px;
+
+  /* Paddings */
+  --padding-xs: 12px;
+  --padding-21xl: 40px;
+  --padding-5xl: 24px;
+  --padding-9xs: 4px;
+  --padding-5xs: 8px;
+  --padding-13xl: 32px;
+  --padding-3xs: 10px;
+  --padding-9xl: 28px;
+  --padding-11xl: 30px;
+
+  /* Border radiuses */
+  --br-5xl: 24px;
+  --br-xs: 12px;
+  --br-5xs: 8px;
+  --br-base: 16px;
+  --br-9xs: 4px;
+  --br-21xl: 40px;
+}

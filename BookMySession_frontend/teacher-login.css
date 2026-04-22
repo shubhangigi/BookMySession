@@ -1,0 +1,170 @@
+.vector-icon,
+.vector-icon1 {
+  position: absolute;
+  top: 0;
+  left: 1038px;
+  width: 503.9px;
+  height: 448px;
+}
+.vector-icon1 {
+  top: 408.3px;
+  left: 677.2px;
+  width: 762.8px;
+  height: 615.7px;
+}
+.vector-icon2,
+.vector-icon3 {
+  position: absolute;
+  top: 245px;
+  left: 459px;
+  width: 421.2px;
+  height: 389px;
+}
+.vector-icon3 {
+  top: 175px;
+  left: 1263px;
+  width: 217px;
+  height: 200.4px;
+}
+.vector-icon4,
+.vector-icon5 {
+  position: absolute;
+  top: 0;
+  left: 868.1px;
+  width: 296.6px;
+  height: 221.3px;
+}
+.vector-icon5 {
+  top: 670.7px;
+  left: 664.1px;
+  height: 272.6px;
+}
+.teacher-login-child {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: var(--br-5xl) 0 0 var(--br-5xl);
+  background-color: var(--color-gray-100);
+  width: 630px;
+  height: 1024px;
+  overflow: hidden;
+}
+.please-enter1 {
+  margin: 0;
+}
+.please-enter-valid-container1 {
+  position: relative;
+}
+.please-enter-valid-info-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.line-div {
+  position: relative;
+  border-top: 1px solid var(--color-gray-400);
+  box-sizing: border-box;
+  width: 382px;
+  height: 1px;
+}
+.your-name-group {
+  width: 381px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-xs);
+}
+.eyeslashfill {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.frame-parent2,
+.frame-parent3,
+.your-session-code-group {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.your-session-code-group {
+  flex-direction: row;
+  gap: 280px;
+}
+.frame-parent2,
+.frame-parent3 {
+  flex-direction: column;
+}
+.frame-parent3 {
+  gap: var(--gap-5xl);
+  font-size: var(--semibold-16-size);
+  color: var(--color-gray-300);
+}
+.frame-parent2 {
+  gap: var(--gap-29xl);
+}
+.login1 {
+  position: relative;
+  cursor: pointer;
+}
+.login-container {
+  border-radius: var(--br-xs);
+  background-color: var(--color-mediumpurple);
+  width: 393px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: var(--padding-xs) 0;
+  box-sizing: border-box;
+  cursor: pointer;
+  font-size: var(--semibold-16-size);
+}
+.frame-parent1 {
+  position: absolute;
+  top: calc(50% - 192px);
+  left: 128px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-29xl);
+}
+.welcome-to-bookmysession-container1 {
+  position: relative;
+  line-height: 70px;
+}
+.welcome-to-bookmysession-frame {
+  position: absolute;
+  top: 155px;
+  left: 730px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  font-size: var(--font-size-61xl);
+  color: var(--color-whitesmoke);
+}
+.copy-1-icon1 {
+  position: absolute;
+  top: 368px;
+  left: 673px;
+  width: 837.3px;
+  height: 628px;
+  object-fit: cover;
+}
+.teacher-login {
+  position: relative;
+  border-radius: var(--br-5xl);
+  background-color: var(--color-mediumslateblue);
+  width: 100%;
+  height: 1024px;
+  overflow: hidden;
+  text-align: left;
+  font-size: var(--font-size-29xl);
+  color: var(--text-colors-text-colors-white);
+  font-family: var(--font-poppins);
+}

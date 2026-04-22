@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="initial-scale=1, width=device-width" />
+
+    <link rel="stylesheet" href="./global.css" />
+    <link rel="stylesheet" href="./landing-page.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=font:wght@400&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Playfair Display:wght@700&display=swap"
+    />
+  </head>
+  <body>
+    <div class="landing-page">
+      <div class="hero">
+        <div class="primary-button" id="primaryButtonContainer">
+          <div class="get-started" id="getStartedText">Get started</div>
+        </div>
+        <div class="number"></div>
+        <div class="text">
+          <div class="text1">
+            <b class="wsdvdvd">
+              <p class="welcome-to1">Welcome To</p>
+              <p class="welcome-to1">BookMySession</p>
+            </b>
+            <div class="empower-your-childs">
+              Empower your child's education with our dedicated platform. Bridge
+              the gap between teachers and parents, ensuring constant support,
+              progress updates, and a brighter future. Welcome to a shared
+              journey in student success!
+            </div>
+          </div>
+        </div>
+        <div class="image">
+          <img
+            class="unsplashfn-tuqvbz0-icon"
+            alt=""
+            src="./public/unsplashfntuqvbz0@2x.png"
+          />
+
+          <b class="bml-munjal-university">BML MUNJAL UNIVERSITY</b>
+        </div>
+        <div class="card">
+          <div class="card-inner">
+            <div class="icons-parent">
+              <img class="icons" alt="" src="./public/icons.svg" />
+
+              <div class="if-you-are">IF YOU ARE A TEACHER</div>
+              <div class="foster-this-connection">
+                Foster this connection by proactively providing regular updates
+                and establishing open channels of communication. Together, we
+                can nurture your child's growth and potential.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="primary-button1" id="primaryButtonContainer1">
+        <div class="get-started1">Get started</div>
+      </div>
+      <div class="card1">
+        <div class="card-inner">
+          <div class="icons-parent">
+            <img class="icons" alt="" src="./public/icons.svg" />
+
+            <div class="if-you-are1">IF YOU ARE A PARENT</div>
+            <div class="engage-with-your">
+              Engage with your child's educators and stay connected with ease.
+              Your child's success is a joint effort, and our platform ensures
+              seamless interaction with faculty members.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      var getStartedText = document.getElementById("getStartedText");
+      if (getStartedText) {
+        getStartedText.addEventListener("click", function (e) {
+          window.location.href = "./teacher-login.html";
+        });
+      }
+      
+      var primaryButtonContainer = document.getElementById("primaryButtonContainer");
+      if (primaryButtonContainer) {
+        primaryButtonContainer.addEventListener("click", function (e) {
+          window.location.href = "./teacher-login.html";
+        });
+      }
+      
+      var primaryButtonContainer1 = document.getElementById(
+        "primaryButtonContainer1"
+      );
+      if (primaryButtonContainer1) {
+        primaryButtonContainer1.addEventListener("click", function (e) {
+          window.location.href = "./parent-login.html";
+        });
+      }
+      </script>
+  </body>
+</html>

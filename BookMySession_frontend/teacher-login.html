@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="initial-scale=1, width=device-width" />
+
+    <link rel="stylesheet" href="./global.css" />
+    <link rel="stylesheet" href="./teacher-login.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=font:wght@400&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Playfair Display:wght@700&display=swap"
+    />
+  </head>
+  <body>
+    <div class="teacher-login">
+      <img class="vector-icon" alt="" src="./public/vector.svg" />
+
+      <img class="vector-icon1" alt="" src="./public/vector1.svg" />
+
+      <img class="vector-icon2" alt="" src="./public/vector2.svg" />
+
+      <img class="vector-icon3" alt="" src="./public/vector3.svg" />
+
+      <img class="vector-icon4" alt="" src="./public/vector4.svg" />
+
+      <img class="vector-icon5" alt="" src="./public/vector4.svg" />
+
+      <div class="teacher-login-child"></div>
+      <div class="frame-parent1">
+        <div class="please-enter-valid-info-container">
+          <div class="frame-parent2">
+            <div class="please-enter-valid-info-container">
+              <b class="please-enter-valid-container1">
+                <p class="please-enter1">Please Enter</p>
+                <p class="please-enter1">Valid Info</p>
+              </b>
+            </div>
+            <div class="frame-parent3">
+              <div class="your-name-group">
+                <div class="please-enter-valid-container1">Your Name</div>
+                <div class="line-div"></div>
+              </div>
+              <div class="your-name-group">
+                <div class="your-session-code-group">
+                  <div class="please-enter-valid-container1">
+                    Your Session Code
+                  </div>
+                  <div class="eyeslashfill"></div>
+                </div>
+                <div class="line-div"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="login-container" id="frameContainer7">
+          <div class="login1" id="loginText">Login</div>
+        </div>
+      </div>
+      <div class="welcome-to-bookmysession-frame">
+        <b class="welcome-to-bookmysession-container1">
+          <p class="please-enter1">Welcome to</p>
+          <p class="please-enter1">BookMySession</p>
+        </b>
+      </div>
+      <img class="copy-1-icon1" alt="" src="./public/110092401-copy-1@2x.png" />
+    </div>
+
+    <script>
+      var loginText = document.getElementById("loginText");
+      if (loginText) {
+        loginText.addEventListener("click", function (e) {
+          window.location.href = "./teacher-1.html";
+        });
+      }
+      
+      var frameContainer7 = document.getElementById("frameContainer7");
+      if (frameContainer7) {
+        frameContainer7.addEventListener("click", function (e) {
+          window.location.href = "./teacher-1.html";
+        });
+      }
+      </script>
+  </body>
+</html>
